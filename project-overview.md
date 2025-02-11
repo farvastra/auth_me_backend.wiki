@@ -70,7 +70,7 @@ Below is a simplified representation of the database schema used in this project
 
 ## 4. Redux State Pseudocode
 
-Below is a high-level pseudocode representation of our Redux state structure:
+Below is a high-level pseudocode representation of my Redux state structure:
 
 ```js
 {
